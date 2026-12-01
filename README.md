@@ -1,52 +1,139 @@
-# Hi, I'm Matheus
+<div align="center">
 
-Computer Science undergraduate at the Federal University of Goiás (UFG), interested in **Data Science, Machine Learning, and ML Engineering**.
+# Matheus Moreno
 
-I enjoy building data-intensive applications and ML systems, working across the entire lifecycle — from data ingestion and processing to model development, APIs, and deployment.
+### Estudante de Ciência da Computação · Ciência de Dados · Engenharia de Machine Learning
 
-## Featured Projects
+Desenvolvendo aplicações orientadas a dados e sistemas de machine learning e inteligência artificial.
+
+[![GitHub](https://img.shields.io/badge/GitHub-gauloish-181717?style=for-the-badge&logo=github)](https://github.com/gauloish)
+
+</div>
+
+---
+
+## `01` / Sobre mim
+
+Sou graduando em **Ciência da Computação pela Universidade Federal de Goiás (UFG)**, com interesse em **Ciência de Dados, Machine Learning e Engenharia de IA**.
+
+Meu foco está no desenvolvimento de sistemas orientados a dados de ponta a ponta — desde a ingestão e o processamento dos dados até o desenvolvimento, a avaliação e a implantação de modelos de aprendizado de máquina.
+
+Gosto de combinar aprendizado estatístico, engenharia de software e infraestrutura de dados para resolver problemas práticos.
+
+<a href="https://www.linkedin.com/in/matheus-moreno0/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:matheus.moreno@discente.ufg.br"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+## `02` / Tecnologias
+
+<div align="center">
+
+**Linguagens**
+
+<img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" />
+
+**Ciência de Dados e Aprendizado de Máquina**
+
+<img src="https://skillicons.dev/icons?i=numpy,pytorch,sklearn&theme=dark" />
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
+![Optuna](https://img.shields.io/badge/Optuna-2E6E9E?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-4B8BBE?style=for-the-badge)
+
+**Backend e Engenharia de Dados**
+
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,docker,git,githubactions&theme=dark" />
+
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
+
+**Inteligência Artificial e LLMs**
+
+![Agno](https://img.shields.io/badge/Agno-20232A?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/Aplicações_com_LLMs-333333?style=for-the-badge)
+
+</div>
+
+## `03` / Projetos em destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [Meu Apê](https://github.com/gauloish/meu-ape)
-**End-to-end Machine Learning platform for real estate price prediction.**
 
-A data-intensive application focused on residential property price estimation in Goiânia, Brazil.
+**Plataforma de Machine Learning para o mercado imobiliário**
 
-- Automated data ingestion and geospatial enrichment.
-- Reproducible ML pipelines with scikit-learn and XGBoost.
-- Hyperparameter optimization with Optuna and nested cross-validation.
-- Model artifact versioning and deployment through Hugging Face Hub and FastAPI.
+Plataforma de previsão de preços de imóveis residenciais em Goiânia.
 
-**Tech:** Python, pandas, scikit-learn, XGBoost, Optuna, FastAPI, PostgreSQL, Docker.
+- Ingestão de dados e engenharia de atributos geoespaciais
+- Modelagem com XGBoost e otimização de hiperparâmetros
+- Validação cruzada aninhada e avaliação de modelos
+- API de inferência com FastAPI
 
-### [Cardiac Conditions](https://github.com/gauloish/condicao-cardiaca)
-**Knowledge extraction and predictive modeling for pediatric cardiac conditions.**
+`Python` `Scikit-learn` `XGBoost` `Optuna` `Docker`
 
-An academic project using anonymized clinical data provided by Real Hospital Português, with institutional ethics approval.
-
-**Tech:** Python, Data Science, Machine Learning.
+</td>
+<td width="50%" valign="top">
 
 ### [Nexus Agent](https://github.com/gauloish/nexus-agent)
-**Retrieval-Augmented Generation application for the ENAP knowledge base.**
 
-A conversational application that retrieves information from a document-based knowledge base.
+**Geração Aumentada por Recuperação (RAG)**
 
-**Tech:** Python, Agno, Qdrant, RAG.
+Aplicação conversacional para recuperação de informações em uma base de conhecimento documental.
 
-### [Treatment Prescription with Machine Learning](https://github.com/gauloish/trabalho-ia)
-**Experimental treatment recommendation using uplift modeling.**
+- Arquitetura RAG
+- Busca vetorial e recuperação de documentos
+- Orquestração de agentes
 
-An academic ML project exploring an S-Learner approach with XGBoost to estimate outcomes under different treatment scenarios, with SHAP-based explainability.
+`Python` `Agno` `Qdrant` `RAG`
 
-**Tech:** Python, XGBoost, SHAP, Machine Learning.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## Technical Skills
+### [Cardiac Conditions](https://github.com/gauloish/condicao-cardiaca)
 
-- **Languages:** Python, SQL, C, C++.
-- **Data Science & ML:** pandas, scikit-learn, XGBoost, PyTorch, Optuna, SHAP.
-- **Backend & Data Engineering:** FastAPI, PostgreSQL, Docker.
-- **AI & Retrieval:** Agno, Qdrant, RAG.
-- **Tools:** Git, GitHub Actions, Linux.
+**Aprendizado de Máquina aplicado à saúde**
 
-## Contact
+Projeto de extração de conhecimento e modelagem preditiva de condições cardíacas em crianças e adolescentes, utilizando dados hospitalares anonimizados.
 
-- GitHub: [@gauloish](https://github.com/gauloish)
+`Python` `Machine Learning` `Ciência de Dados`
+
+</td>
+<td width="50%" valign="top">
+
+### [Treatment Prescription with ML](https://github.com/gauloish/trabalho-ia)
+
+**Aprendizado de Máquina Causal**
+
+Projeto acadêmico que explora a estimativa de cenários de tratamento para câncer de mama utilizando uma abordagem S-Learner.
+
+- Modelagem com XGBoost
+- Comparação de cenários de tratamento
+- Interpretabilidade de modelos com SHAP
+
+`Python` `XGBoost` `SHAP` `Causal ML`
+
+</td>
+</tr>
+</table>
+
+## `04` / Atualmente estudando
+
+- Aprendizado Estatístico e Teoria da Informação
+- Engenharia de Machine Learning e MLOps
+- Engenharia de Dados e sistemas distribuídos
+- Aplicações com LLMs e avaliação de sistemas de IA
+
+---
+
+<div align="center">
+
+**Let's build something meaningful.**
+
+[![GitHub](https://img.shields.io/badge/Meu_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gauloish)
+
+</div>
